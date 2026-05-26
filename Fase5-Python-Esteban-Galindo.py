@@ -1,7 +1,7 @@
-# Nombre del estudiante: Esteban
-# Grupo: 4444
-# Programa: Ingeniería de Sistemas
-# Código Fuente: autoría propia
+# Nombre del estudiante: Esteban Galindo Correa
+# Grupo: 751
+# Programa: Ingenieria de Sistemas
+# Codigo Fuente: autoria propia
 
 # Matriz con los recursos y horas trabajadas
 recursos = [
@@ -18,7 +18,7 @@ def calcular_jornada(horas):
     if total_horas > 40:
         clasificacion = "Sobretiempo"
     else:
-        clasificacion = "Horario Estándar"
+        clasificacion = "Horario Estandar"
 
     return total_horas, clasificacion
 
@@ -35,5 +35,5 @@ for recurso in recursos:
 
     print("Nombre:", nombre)
     print("Total de horas:", total)
-    print("Clasificación:", clasificacion)
+    print("Clasificacion:", clasificacion)
     print("----------------------------")
